@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Optoelectronics MCQ Bank</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--tx:#14213d;--mut:#5b6785;--pri:#1d4ed8;--ok:#15803d;--bad:#b91c1c;--bd:#d9e0ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--card:#171f36;--tx:#e8ecf8;--mut:#9aa6c6;--pri:#6b9bff;--ok:#4ade80;--bad:#f87171;--bd:#2a3556}}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,"Segoe UI",Tahoma,Arial,sans-serif}
+main{max-width:720px;margin:auto;padding:16px}
+h1{font-size:1.35rem;margin:.2em 0}.sub{color:var(--mut);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;padding:10px 14px;text-align:start}
+button:hover:not(:disabled){border-color:var(--pri)}button.p{background:var(--pri);color:#fff;border-color:var(--pri);text-align:center}
+button:disabled{cursor:default}
+.opt{display:block;width:100%;margin:8px 0}.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,transparent)}
+.bar{height:6px;background:var(--bd);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri)}
+.tag{font-size:.75rem;color:var(--mut)}
+.sol{background:var(--bg);border-inline-start:4px solid var(--pri);padding:10px 14px;border-radius:8px;margin-top:10px}
+.ok-t{color:var(--ok);font-weight:600}.bad-t{color:var(--bad);font-weight:600}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.en{direction:ltr;text-align:left}
+table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:start}
+th{color:var(--mut);font-weight:600}
+</style></head><body><main id="app"></main>
+<script>
+const M=(q,o,a,e)=>({q,o,a,e});
+const S={
+"Sheet 1":[
+M("In macroscopic optoelectronic systems, how is a material classified if it allows light waves to propagate through its body completely undisturbed?",["Opaque","Translucent","Transparent","Absorptive"],2,"A transparent body passes light through without absorbing or scattering it, so the wave is undisturbed."),
+M("Which fundamental optical mechanic involves light bouncing off material boundaries randomly in all directions?",["Coherent Reflection","Radiative Emission","Scattering","Direct Absorption"],2,"Random re-direction in all directions is the definition of scattering."),
+M("At an absolute temperature of 0 Kelvin (0K), what is the electrical status of a pure semiconductor's energy bands?",["The valence band is fully occupied by electrons, and the conduction band is completely empty.","Both bands are equally populated with free carrier electrons.","The conduction band is fully occupied, acting as a perfect metallic conductor.","The forbidden bandgap zone collapses to zero."],0,"At 0 K there is no thermal energy, so no electron has crossed the gap and the conduction band stays empty.")],
+"Sheet 2":[
+M("Why is a direct bandgap semiconductor (like GaAs) dramatically superior for light-emitting applications compared to an indirect bandgap semiconductor (like Silicon)?",["It requires an extra phonon particle to conserve energy.","Its conduction band minimum aligns at k = 0 with the valence band maximum, ensuring highly efficient direct photon change.","It features a parabolic density of states curve that blocks heat.","It only operates under heavy reverse bias electrostatics."],1,"Both band edges sit at the same k, so recombination is a direct, first-order radiative transition with no phonon needed."),
+M("Joining two different semiconductor materials with different energy bandgaps forms which structural optoelectronic configuration?",["Homojunction","Heterojunction","Localized Defect Center","Bulk Intrinsic Solid"],1,"A junction between two different materials (hence different gaps) is by definition a heterojunction."),
+M("What spatial consequence occurs when a double heterostructure sandwich layer is engineered down to a thickness narrower than 10 nanometers?",["The material transforms back into a metal.","Carrier lifetime becomes infinite due to trapping.","Carrier motion is restricted to a 2D plane, causing energy levels to become quantized.","The absorption coefficient (α) drops permanently to zero."],2,"Below about 10 nm the well is a quantum well, so motion is quantized across it and carriers move freely only in the plane.")],
+"Sheet 3":[
+M("What is the primary physical emission process responsible for generating light in a standard Light Emitting Diode (LED)?",["Stimulated Emission","Spontaneous Emission","Coherent Optical Amplification","Multi-photon Laser Oscillation"],1,"An LED has no cavity feedback, so light comes from random spontaneous recombination of injected carriers."),
+M("Why do conventional homojunction Silicon (Si) or Germanium (Ge) p-n diodes fail to emit any useful optical output power?",["They lack a defined depletion region.","They cannot be forward biased effectively.","They possess indirect bandgaps where recombination releases energy predominantly as heat rather than light.","Their internal quantum efficiency is exactly 100%."],2,"An indirect gap needs a phonon to conserve momentum, so almost all the energy leaves as heat instead of photons."),
+M("Which structural LED design etches a profile into the substrate to place an optical fiber core directly adjacent to a circular active area, maximizing coupling efficiency?",["Edge-Emitting LED (ELED)","Burrus-Type Surface-Emitting LED (SLED)","Fabry-Perot Double Heterostructure","Quantum Dot Distributed Feedback Array"],1,"The Burrus (etched-well) SLED etches a well so the fibre sits against the emitting area, which is what raises coupling efficiency.")],
+"Sheet 5":[
+M("Which distinct quantum mechanics forms the basis for coherent amplification inside an operational Laser Diode (LD)?",["Spontaneous Recombination","SRH Free Carrier Trapping","Stimulated Emission","Beer-Lambert Non-radiative Decay"],2,"Stimulated emission copies the incoming photon, giving coherent amplification."),
+M("How is the critical optical feedback loop typically implemented inside a standard semiconductor injection laser diode?",["By positioning external mirrors far away from the casing.","By precisely cleaving the semiconductor material along its parallel crystal planes.","By roughening all outer edges of the active layer.","By applying a zero-voltage bias across the junction."],1,"The cleaved parallel facets act as the two cavity mirrors, using the crystal–air index step."),
+M("What prerequisite condition must be established within the active medium energy levels to transform an optical amplifier into a lasing oscillator?",["The carrier generation rate must balance out to zero.","Population Inversion (N₂ > N₁) where the upper level has more electrons than the lower level.","The total cavity length must be smaller than 10 nm.","The feedback faces must be entirely rough cut."],1,"Gain requires more carriers in the upper level than the lower, so stimulated emission beats absorption.")],
+"Sheet 6":[
+M("Unlike LEDs, which rely on spontaneous emission, laser diodes operate primarily on which mechanism?",["Photoelectric emission","Stimulated emission","Thermal emission","Spontaneous absorption"],1,"Lasing is built on stimulated emission, which is what makes the output coherent."),
+M("Which of the following is NOT a fundamental prerequisite for laser action?",["Population inversion","Optical feedback","Stimulated emission","Spontaneous polarization"],3,"The three prerequisites are inversion, feedback and stimulated emission; spontaneous polarization is not one of them."),
+M("Population inversion is achieved in a semiconductor laser by:",["Cooling the device to absolute zero","Injecting a very high density of current into the active region","Decreasing the cavity length","Reducing the reflectivity of the mirrors"],1,"Heavy forward current floods the active region until the upper level holds more carriers than the lower."),
+M("Below the threshold current (Ith), a laser diode behaves exactly like:",["An optical amplifier","A photodetector","A Light Emitting Diode (LED)","A solar cell"],2,"Under threshold there is no oscillation, so the device emits spontaneous, incoherent light like an LED."),
+M("Which type of advanced laser architecture utilizes a microscopic Bragg grating etched alongside the active layer to achieve a single longitudinal mode?",["Fabry-Perot (FP) Laser","Distributed Feedback (DFB) Laser","Vertical-Cavity Surface-Emitting Laser (VCSEL)","Quantum Dot Laser"],1,"The Bragg grating in a DFB laser selects one longitudinal mode instead of the many of a Fabry–Perot cavity."),
+M("In a VCSEL, light is emitted:",["Parallel to the chip surface from the cleaved edges","Perpendicular to the chip surface","Omnidirectionally from the center","Only when backward-biased"],1,"The cavity is vertical, so the beam leaves the top surface, perpendicular to the chip."),
+M("Compared to LEDs, laser diodes exhibit a spectral linewidth (Δλ) that is:",["Much wider (20–40 nm)","Dependent only on the current density","Extremely narrow (< 1 nm)","Exactly equal to the central wavelength"],2,"Coherent single-mode oscillation gives a linewidth well under 1 nm, against tens of nm for an LED.")],
+"Sheet 7":[
+M("While both photodetectors and solar cells generate electron-hole pairs via light absorption, their core difference lies in their purpose: photodetectors .............., whereas solar cells harvest electrical power.",["emit monochromatic light","measure or detect optical signals","apply a high forward bias voltage","behave as linear electrical resistors"],1,"The purpose of a detector is to read an optical signal; the solar cell's purpose is to deliver power."),
+M("For intrinsic absorption to occur in a photodetector, the incident photon energy (hν) must be .................",["less than the semiconductor bandgap (Eg)","exactly equal to zero","greater than or equal to the semiconductor bandgap (Eg)","independent of the semiconductor material"],2,"A photon can only lift an electron across the gap if hν ≥ Eg."),
+M("Which performance metric is defined as the ratio of generated electron-hole pairs to the number of incident photons?",["Responsivity (R)","Dark Current","Fill Factor (FF)","Quantum Efficiency (η)"],3,"Quantum efficiency counts carriers per incident photon; responsivity converts that into A/W."),
+M("The residual current that flows through a photodetector even when no light is shining on it is known as the .......................",["Short-circuit current","Dark current","Photocurrent","Intrinsic current"],1,"Current in the absence of illumination is the dark current, and it sets the noise floor."),
+M("Which type of photodiode incorporates an undoped layer between the p and n regions to widen the depletion layer and increase response speed?",["Photoconductor","p-n Photodiode","p-i-n Photodiode (PIN)","Avalanche Photodiode (APD)"],2,"The intrinsic i-layer widens the depletion region, which cuts transit time and capacitance."),
+M("Avalanche Photodiodes (APDs) achieve high internal gain and sensitivity to weak signals through which physical mechanism?",["Spontaneous emission","Impact ionization","Radiative recombination","Shunt resistance shielding"],1,"A high reverse field accelerates carriers until they knock out further pairs by impact ionization."),
+M("Solar cells are designed to extract electrical power from sunlight with maximum efficiency under ........................",["zero external bias voltage","very high reverse bias voltage","high forward bias current injection","constant AC voltage modulation"],0,"A solar cell is a self-generating device, so it works in the photovoltaic mode with no external bias."),
+M("In the standard equivalent circuit of a practical solar cell, the leakage current paths are represented by a ............................",["Series resistor (Rs)","Ideal current source","Parallel shunt resistor (Rsh)","Forward-biased LED"],2,"Leakage across the junction is a shunt path, modelled as Rsh in parallel with the diode.")]
+};
+
+const PARTS={
+ "الجزء الأول":["Sheet 1","Sheet 2","Sheet 3"],
+ "الجزء الثاني":["Sheet 5","Sheet 6"],
+ "الجزء الثالث":["Sheet 7"]
+};
+const partQs=k=>PARTS[k].flatMap(n=>S[n].map(x=>({...x,sh:n})));
+const allQs=()=>Object.keys(PARTS).flatMap(partQs);
+const ALL="المنهج كله";
+
+const app=document.getElementById('app');let st;
+const KEY='optoMcqBankScores_v1';
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return []}};
+const save=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+
+function home(){
+ const sc=load();
+ const best=k=>{const r=sc.filter(s=>s.part===k);return r.length?Math.max(...r.map(s=>s.pct))+'%':'—'};
+ app.innerHTML=`<h1>🔬 Optoelectronics MCQ Bank</h1>
+ <p class="sub">اختار جزء تحله، أو حل المنهج كله. الأسئلة ثابتة في كل جزء، بس ترتيب الأسئلة وترتيب الاختيارات بيتغير كل مرة. بعد كل إجابة بيظهر الشرح.</p>
+ <div class="grid">
+ ${Object.keys(PARTS).map(k=>`<button onclick="start('${k}')"><b>${k}</b><br><span class="sub">${PARTS[k].join(' + ')}<br>${ar(partQs(k).length)} أسئلة · أفضل نتيجة: ${best(k)}</span></button>`).join('')}
+ <button class="p" onclick="start('${ALL}')"><b>${ALL}</b><br>${ar(allQs().length)} سؤال · أفضل نتيجة: ${best(ALL)}</button>
+ </div>
+ <div class="row"><button onclick="board()">📊 قايمة الدرجات (${ar(sc.length)})</button></div>`;}
+
+function start(k){
+ let q=k===ALL?allQs():partQs(k);
+ q=shuf(q).map(x=>{const ix=shuf(x.o.map((_,i)=>i));return {...x,o:ix.map(i=>x.o[i]),a:ix.indexOf(x.a)}});
+ st={q,i:0,sc:0,tot:0,k,saved:false};show();}
+
+function show(){
+ if(st.i>=st.q.length){
+  const pct=st.tot?Math.round(100*st.sc/st.tot):0;
+  if(!st.saved){const a=load();a.unshift({part:st.k,sc:st.sc,tot:st.tot,pct,date:new Date().toISOString()});save(a.slice(0,200));st.saved=true;}
+  app.innerHTML=`<div class="card"><h1>خلصت! 🎉</h1><p>${st.k}: النتيجة <b>${st.sc}/${st.tot}</b> (${pct}%)</p><p class="sub">اتسجلت في قايمة الدرجات.</p>
+  <div class="row"><button class="p" onclick="start('${st.k}')">حاول تاني</button><button onclick="board()">📊 قايمة الدرجات</button><button onclick="home()">🏠 الرئيسية</button></div></div>`;return;}
+ const q=st.q[st.i],n=st.q.length;
+ app.innerHTML=`<div class="bar"><i style="width:${100*st.i/n}%"></i></div>
+ <div class="card"><div class="tag">${st.k} · ${q.sh} · ${ar(st.i+1)}/${ar(n)}</div>
+ <p class="en">${q.q}</p>${q.o.map((o,j)=>`<button class="opt en" onclick="pick(${j})">${'abcd'[j]}) ${o}</button>`).join('')}<div id="nx"></div></div>
+ <div class="row"><button onclick="if(confirm('تخرج من الامتحان؟ مش هتتسجل درجة.'))home()">🏠 خروج</button></div>`;}
+
+function pick(j){const q=st.q[st.i],b=document.querySelectorAll('.opt');
+ b.forEach((x,k)=>{x.disabled=true;if(k===q.a)x.classList.add('ok');else if(k===j)x.classList.add('no')});
+ st.tot++;if(j===q.a)st.sc++;
+ const last=st.i>=st.q.length-1;
+ document.getElementById('nx').innerHTML=`<p class="${j===q.a?'ok-t':'bad-t'}">${j===q.a?'✔ صح!':'✘ غلط'}</p><div class="sol en">${q.e}</div><div class="row"><button class="p" onclick="st.i++;show()">${last?'شوف النتيجة':'التالي ←'}</button></div>`;}
+
+function board(){
+ const sc=load();
+ const rows=sc.map(s=>{const d=new Date(s.date);
+  return `<tr><td>${s.part}</td><td class="en">${s.sc}/${s.tot}</td><td class="${s.pct>=50?'ok-t':'bad-t'}">${s.pct}%</td><td class="en">${d.toLocaleDateString('en-GB')} ${d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}</td></tr>`}).join('');
+ app.innerHTML=`<h1>📊 قايمة الدرجات</h1>
+ <div class="card">${sc.length?`<table><tr><th>الجزء</th><th>الدرجة</th><th>%</th><th>التاريخ</th></tr>${rows}</table>`:'<p class="sub">لسه ماحلتش أي امتحان.</p>'}</div>
+ <div class="row"><button class="p" onclick="home()">🏠 الرئيسية</button>${sc.length?`<button onclick="if(confirm('تمسح كل الدرجات؟')){save([]);board()}">🗑 مسح الدرجات</button>`:''}</div>`;}
+
+home();
+</script></body></html>
